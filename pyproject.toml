@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-hybrid-search-pipeline"
+version = "0.1.0"
+description = "Hybrid BM25 + hashing-embedding search for RAG, with rank fusion and labelled evaluation. Standard library only."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Narayandas" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["rag_hybrid_search"]
